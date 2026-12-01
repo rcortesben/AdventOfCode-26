@@ -7,7 +7,7 @@ import (
 )
 
 const (
-	challengeFile   string = "puzzle1.txt"
+	challengeFile   string = "puzzle.txt"
 	numOfChallenges        = 2
 	numOfThings            = 6
 	maxProductId           = 999
